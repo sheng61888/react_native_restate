@@ -34,9 +34,9 @@ module.exports = {
         },
         black: {
           DEFAULT: "#000000",
-          100: "#494949ff",
+          100: "#b5b5b5ff",
           200: "#7b7b7bff",
-          300: "#b5b5b5ff",
+          300: "#494949ff",
         },
         danger: "#FF4757",
         success: "#00C853",
