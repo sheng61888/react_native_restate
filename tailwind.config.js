@@ -20,14 +20,8 @@ module.exports = {
       colors: {
         primary: {
           100: "#adc7faff",
-          200: "#86cbefff",
-          300: "#63b9e9ff",
-          400: "#40a5e3ff",
-          500: "#1d91ddff",
-          600: "#0078d7ff",
-          700: "#0078d7ff",
-          800: "#0078d7ff",
-          900: "#0078d7ff",
+          200: "#1a5be8ff",
+          300: "#0059ddff",
         },
         accent: {
           100: "#FBFBFD",

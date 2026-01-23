@@ -34,7 +34,8 @@ const SignIn = () => {
       <ScrollView contentContainerClassName="h-full">
         <Image
           source={images.onboarding}
-          className="w-full h-4/6 resizeMode='contain"
+          className="w-full h-4/6"
+          resizeMode="contain"
         />
 
         <View className="px-10">
@@ -43,7 +44,7 @@ const SignIn = () => {
           </Text>
 
           <Text className="text-center text-3xl font-bold mt-2 font-rubik-bold">
-            Let's Get You Closer to {"\n"}
+            Let&apos;s Get You Closer to{"\n"}
             <Text className="text-primary-300">Your Dream Home</Text>
           </Text>
 
@@ -61,7 +62,7 @@ const SignIn = () => {
                 className="w-5 h-5"
                 resizeMode="contain"
               />
-              <Text className="ml-2 text-black-100text-lg font-rubik-medium">
+              <Text className="ml-2 text-black-100 text-lg font-rubik-medium">
                 Continue with Google
               </Text>
             </View>
